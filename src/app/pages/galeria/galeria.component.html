@@ -1,0 +1,28 @@
+<section class="galeria-page">
+  <header class="galeria-header">
+    <p class="eyebrow">Archivo cronológico</p>
+    <h1>Galería de trabajos</h1>
+    <div class="filtros">
+      <a *ngFor="let s of secciones" [href]="'#' + s.id">{{ s.titulo }}</a>
+    </div>
+  </header>
+
+  <section *ngFor="let seccion of secciones" [id]="seccion.id" class="bloque-evento">
+    <div class="bloque-meta">
+      <span class="fecha">{{ seccion.etiquetaFecha }}</span>
+      <h2>{{ seccion.titulo }}</h2>
+      <small>Carpeta local prevista: {{ seccion.carpeta }}</small>
+    </div>
+
+    <div class="grid-fotos">
+      <figure *ngFor="let foto of seccion.fotos">
+        <img
+          [src]="usarPlaceholders ? foto.placeholderUrl : foto.archivoLocal"
+          [alt]="foto.alt"
+          loading="lazy"
+        />
+        <figcaption>{{ foto.alt }}</figcaption>
+      </figure>
+    </div>
+  </section>
+</section>

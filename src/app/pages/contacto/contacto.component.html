@@ -1,0 +1,144 @@
+
+<section class="contacto-page">
+
+  <p class="eyebrow">Encargos y consultas</p>
+
+  <h1>Contacto</h1>
+
+  <p class="intro">
+    Cuéntanos qué necesitas (ramo, boda, evento o consulta)
+    y te responderemos por correo.
+  </p>
+
+  <form
+    [formGroup]="form"
+    (ngSubmit)="enviar()"
+    class="formulario"
+    novalidate>
+
+    <!-- Honeypot oculto anti-bots -->
+    <input
+      type="text"
+      formControlName="honeypot"
+      class="honeypot"
+      tabindex="-1"
+      autocomplete="off"
+      aria-hidden="true"
+    />
+
+    <!-- Nombre -->
+    <label>
+      Nombre
+
+      <input
+        type="text"
+        formControlName="nombre"
+        placeholder="Tu nombre"
+        required
+      />
+
+      <small
+        class="field-error"
+        *ngIf="form.controls.nombre.touched &&
+               form.controls.nombre.invalid">
+
+        Escribe al menos 2 caracteres.
+
+      </small>
+    </label>
+
+    <!-- Email -->
+    <label>
+      Correo electrónico
+
+      <input
+        type="email"
+        formControlName="email"
+        placeholder="tu@correo.com"
+        required
+      />
+
+      <small
+        class="field-error"
+        *ngIf="form.controls.email.touched &&
+               form.controls.email.invalid">
+
+        Introduce un correo válido.
+
+      </small>
+    </label>
+
+    <!-- Fecha -->
+    <label>
+      Fecha aproximada (opcional)
+
+      <input
+        type="date"
+        formControlName="fechaEvento"
+      />
+    </label>
+
+    <!-- Mensaje -->
+    <label>
+      Mensaje
+
+      <textarea
+        rows="5"
+        formControlName="mensaje"
+        placeholder="Detalles del arreglo, paleta de colores o fecha del evento..."
+        required
+      ></textarea>
+
+      <small
+        class="field-error"
+        *ngIf="form.controls.mensaje.touched &&
+               form.controls.mensaje.invalid">
+
+        Cuéntanos un poco más (mínimo 10 caracteres).
+
+      </small>
+    </label>
+
+    <!-- Google reCAPTCHA v2 -->
+    <div
+      #recaptchaContainer
+      class="captcha-box">
+    </div>
+
+    <small
+      class="field-error"
+      *ngIf="captchaError">
+
+      Completa la verificación anti-bots antes de enviar.
+
+    </small>
+
+    <!-- Botón -->
+    <button
+      type="submit"
+      [disabled]="enviando">
+
+      {{ enviando ? 'Enviando...' : 'Enviar consulta' }}
+
+    </button>
+
+    <!-- Mensajes de estado -->
+    <p
+      class="ok"
+      *ngIf="estadoEnvio === 'ok'">
+
+      Mensaje enviado. Gracias por escribir a ORIA Estudio Floral.
+
+    </p>
+
+    <p
+      class="error"
+      *ngIf="estadoEnvio === 'error'">
+
+      No se pudo enviar el mensaje. Revisa los datos o inténtalo de nuevo.
+
+    </p>
+
+  </form>
+
+</section>

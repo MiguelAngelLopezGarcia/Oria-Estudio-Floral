@@ -1,0 +1,100 @@
+
+.contacto-page {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 3.5rem 1.5rem 5rem;
+  color: #565942;
+
+  .eyebrow {
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.22em;
+    color: #6e6d61;
+    margin: 0 0 0.5rem;
+  }
+
+  h1 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: clamp(2.2rem, 4vw, 3.2rem);
+    font-weight: 400;
+    margin: 0 0 0.75rem;
+  }
+
+  .intro {
+    color: #6e6d61;
+    line-height: 1.65;
+    margin-bottom: 2.2rem;
+  }
+}
+
+.formulario {
+  display: grid;
+  gap: 1.25rem;
+
+  label {
+    display: grid;
+    gap: 0.45rem;
+    font-size: 0.9rem;
+  }
+
+  input,
+  textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0.85rem 1rem;
+    border: 1px solid #c9c4b5;
+    background: #efe8de;
+    color: #232323;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.95rem;
+  }
+
+  textarea {
+    resize: vertical;
+  }
+
+  button {
+    justify-self: start;
+    padding: 0.95rem 2.2rem;
+    border: 1px solid #565942;
+    background: #565942;
+    color: #f6f1ea;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    font-size: 0.78rem;
+    cursor: pointer;
+
+    &:disabled {
+      opacity: 0.6;
+      cursor: not-allowed;
+    }
+  }
+}
+
+// Honeypot invisible para visitantes
+.honeypot {
+  position: absolute !important;
+  left: -10000px !important;
+  width: 1px !important;
+  height: 1px !important;
+  overflow: hidden;
+}
+
+.captcha-box {
+  min-height: 78px;
+}
+
+.field-error {
+  color: #8b3a2b;
+  font-size: 0.82rem;
+}
+
+.ok {
+  color: #2f3e34;
+  margin: 0;
+}
+
+.error {
+  color: #8b3a2b;
+  margin: 0;
+}

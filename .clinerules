@@ -1,0 +1,22 @@
+# Reglas del proyecto: Floristería
+- Stack: Angular standalone components, SCSS, solo frontend (sin backend propio).
+- Diseño editorial y orgánico (EVITAR aspecto genérico de IA):
+  - No usar gradientes morados/azules, ni sombras pesadas, ni tarjetas idénticas en cuadrícula aburrida.
+  - Paleta: fondo crema/lino cálido (#F8F5F0), verde salvia/oliva oscuro (#2F3E34), terracota suave (#C27D63) y texto carbón (#232323).
+  - Tipografía: serif elegante para títulos (Cormorant Garamond o Playfair Display) y sans-serif limpia para cuerpo (Inter o DM Sans).
+  - Mucho espacio en blanco, composición asimétrica para las fotos de flores y textos cortos y naturales en español.
+- Mantener los cambios pequeños y enfocados en un solo componente por tarea.
+
+# Identidad visual: ORIA Estudio Floral
+- Marca: ORIA Estudio Floral.
+- Paleta exacta (extraída del logo):
+  - Fondo principal: #F6F1EA (crema/lino cálido)
+  - Fondo secundario/superficies: #EFE8DE
+  - Color principal (textos, logo, acentos): #565942 (verde oliva/musgo oscuro)
+  - Acento suave / bordes: #C9C4B5
+  - Texto secundario: #6E6D61
+- Tipografías (Google Fonts):
+  - Títulos / marca: "Cormorant Garamond" (serif elegante de alto contraste)
+  - Subtítulos / etiquetas en mayúsculas con tracking amplio y cuerpo: "Inter" o "Montserrat" (pesos 300 y 400)
+- Estilo: editorial, minimalista, botánico, mucho espacio en blanco, bordes rectos o muy sutiles (sin sombras pesadas, sin gradientes llamativos, sin tarjetas repetitivas).
+- Regla técnica: editar solo los archivos solicitados; NO ejecutar comandos en terminal.
